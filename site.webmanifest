@@ -1,0 +1,12 @@
+{
+  "name": "StudySpace",
+  "short_name": "StudySpace",
+  "description": "Your study life, organized. Assignments, notes, schedules and exams in one workspace.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#4F46E5",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
